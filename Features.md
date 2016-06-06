@@ -1,28 +1,31 @@
-JSBoard 개발 모토
+Features of JSBoard
 ===
 
-JSBoard가 지향하는 개발 방향은 다음과 같습니다.
-
-##1. Any OS support
- * 다음의 OS에서 테스트가 되어졌습니다.
-  * [Redhat](https://ko.wikipedia.org/wiki/%EB%A0%88%EB%93%9C%ED%96%87) / [CentOS](https://ko.wikipedia.org/wiki/CentOS) / [Fedora](https://ko.wikipedia.org/wiki/%ED%8E%98%EB%8F%84%EB%9D%BC_(%EC%9A%B4%EC%98%81_%EC%B2%B4%EC%A0%9C))
-  * [안녕 리눅스](https://ko.wikipedia.org/wiki/%EC%95%88%EB%85%95_%EB%A6%AC%EB%88%85%EC%8A%A4)
-  * [Debian](https://ko.wikipedia.org/wiki/%EB%8D%B0%EB%B9%84%EC%95%88) / [Ubuntu](https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%B6%84%ED%88%AC_(%EC%9A%B4%EC%98%81_%EC%B2%B4%EC%A0%9C))
-  * Windows NT4/2000/2003/2008/XP/Vista
-  * [Solaris](https://ko.wikipedia.org/wiki/%EC%86%94%EB%9D%BC%EB%A6%AC%EC%8A%A4_(%EC%9A%B4%EC%98%81_%EC%B2%B4%EC%A0%9C))
-  * [FreeBSD](https://ko.wikipedia.org/wiki/FreeBSD)
-  * [NetBSD](https://ko.wikipedia.org/wiki/NetBSD)
-
-##2. Any Browsers support (include Text based browsers)
- * [Internet Explorer](https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%9D%B5%EC%8A%A4%ED%94%8C%EB%A1%9C%EB%9F%AC) 5~11
- * [Firefox](https://ko.wikipedia.org/wiki/%EB%AA%A8%EC%A7%88%EB%9D%BC_%ED%8C%8C%EC%9D%B4%EC%96%B4%ED%8F%AD%EC%8A%A4)
- * [Netscape](https://ko.wikipedia.org/wiki/%EB%84%B7%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%94%84)
- * [Safari](https://ko.wikipedia.org/wiki/%EC%82%AC%ED%8C%8C%EB%A6%AC_(%EC%9B%B9_%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80))
- * [Opera](https://ko.wikipedia.org/wiki/%EC%98%A4%ED%8E%98%EB%9D%BC_(%EC%9B%B9_%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80))
- * [w3m](https://ko.wikipedia.org/wiki/W3m)
- * [lynx](https://ko.wikipedia.org/wiki/%EB%A7%81%ED%81%AC%EC%8A%A4_(%EC%9B%B9_%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80))
- * [links](https://ko.wikipedia.org/wiki/%EB%A7%81%ED%81%AC_(%EC%9B%B9_%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80))
-
-##3. [W3C](https://ko.wikipedia.org/wiki/W3C) 표준 지원
-
-##4. 보안 강화
+ 1. PHP와 MySQL을 이용한 빠르고 강력하며 이해하기 쉬운 코드 구조
+  * 1.x 까지는 PHP 4.0.3 / MySQL 3.23 이상
+  * 2.x 부터는 PHP 4.1.0 이상 버전을 요구
+ 1. 각 게시판별 관리자 제공
+ 1. 첨부 파일 기능 제공 및 첨부 파일 preview 지원 (전체 관리자에서 전체 제어 지원)
+ 1. 글 내의 URL 자동 링크 지원
+ 1. 색상별 theme 지원 (1.3 이하 버전)
+ 1. Design based theme 지원 (2.0 이상)
+ 1. 악성 스크립트 방지 기능 지원
+ 1. HTML 쓰기 지원
+  * 2.0.12 까지 지원
+  * 2.0.13 부터 Cross site attack 문제로 제한된 태그로 지원
+ 1. 회원 전용 기능 지원 (2.0 이상)
+ 1. email 수집 방지 기능 지원 (2.0 이상)
+ 1. 최신글 리스트 보기 기능 지원
+ 1. 정규 표현식 검색 기증 지원 (0.8 이상)
+ 1. i18n (국제화) 기능 지원
+  * 한국어 / 영어 / 일어 지원
+ 1. 글 등록 IP 표시 기능 및 등록 IP 검색 기능 지원
+ 1. 글 등록시 메일 통보 기능 지원
+ 1. 특정 이름이나 특정 메일 주소로 글 등록 제한 기능 지원
+ 1. Multimedia 기능 제공
+  * 음악/동영상 파일 업로드시 읽기 모드에서 자동 실행
+ 1. 공지사항 기능 지원
+ 1. 무단 링크 방지 기능 지원
+ 1. 코멘트 기능 지원
+ 1. code 쓰기 기능 지원 (2.0.14 이후)
+ 1. interwiki 지원 (2.0.14 이후)
