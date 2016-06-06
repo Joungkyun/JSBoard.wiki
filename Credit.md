@@ -15,11 +15,7 @@ Contributers
   * 게시판 관리 프로그램(OOPS Administration Center)을 기증하면서 참여 시작
   * 0.6 부터 현재까지 JSBoard의 코드 Maintaining을 하고 있음
 
-##3. Developer
-
-  * 김정균님에게 떠밀려 억지로(?) 버그 픽스를 하고 있음 :-)
-
-##4. Special Thanks
+##3. Special Thanks
  * 장현성 https://github.com/peter-jang
   * JSBoard 2.0.11 ~ 2.0.13 developer
  * 최기수 choiks@nuri.net
@@ -34,7 +30,7 @@ Contributers
   * hacksware 보안 사이트 운영
   * JSBoard의 보안 버그 및 exploit을 reporting
 
-##5. Version History
+##4. Version History
  * v0.1 (1999/08)
   * 김병찬
  * v0.2 (1999/11/17)
