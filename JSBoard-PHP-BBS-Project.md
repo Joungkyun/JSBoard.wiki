@@ -1,6 +1,3 @@
-JSBoard Project
-===
-
 본 공간은 [JSBoard](https://github.com/Joungkyun/JSBoard/wiki)의 오픈 프로젝트를 수행하기 위한 공간입니다. 누구나 참여 하실 수 있으며, 프로그램을 받아 가실 수 있습니다. [JSBoard](https://github.com/Joungkyun/JSBoard/wiki)는 현재 Redhat, Debian, FreeBSD, Windows, Solaris등의 OS에서 테스트가 되어졌습니다.
 
 * [[공헌자|Credit]]
