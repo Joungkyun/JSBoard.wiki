@@ -26,11 +26,11 @@ JSBoard PHP BBS Project
  * [[보안 설정|Operation/Security]]
  * [[운영 매뉴얼|Operation/Operate]]
  * [[설정 파일 매뉴얼|Operation/Configuration]]
- * [[글 작성 방법|Operation/WriteMetod]]
+ * [[글 작성 방법|Operation/Writing-Method]]
 
 ###4. Development
  * [[테마 템플릿 제작 방법|Development/Make-Theme-Template]]
  * [[Captcha 사용법|Development/Captcha]]
- * [[최신글 리스트 출력|Development/Prelist]]
- * [[JSBoard 언어 추가|Development/AddLanguage]]
+ * [[최신글 리스트 출력|Development/Latest-listing]]
+ * [[JSBoard 언어 추가|Development/Add-Language]]
 
