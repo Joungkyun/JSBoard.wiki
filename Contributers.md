@@ -1,6 +1,3 @@
-Contributers
-===
-
 ##1. Original Developer
 
  * 김병찬 http://linux.sarang.net/
