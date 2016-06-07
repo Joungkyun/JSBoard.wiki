@@ -9,9 +9,7 @@ JSBoard는 2.0.14부터 기존의 HTML 쓰기를 지원하지 않는다. 이유�
 
 JSBoard 2.0.14부터는 기존의 HTML 쓰기 옵션을 지원하지 않고, PHPBB의 ***bb code***와 유사한 특정 tag를 지원한다. 지원되는 태그는 다음과 같으며, 관리자에 의하여 확장 될 수 있다.
 
-  * **[b]볼드[/b]**
-  * *[i]이탤릭[/i]*
-  * <font color="red">[font color="red"]폰트[/font]</font>
+   ![쓰기 형식 예제 이미지](https://raw.githubusercontent.com/Joungkyun/joungkyun.github.com/master/project/imgs/jsboard-html-write.jpg)
 
 
 ##3. Code 작성
