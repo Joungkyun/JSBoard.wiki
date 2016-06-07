@@ -11,7 +11,7 @@ Contributors
 
 ##2. Maintainer
  * 김정균 http://oops.org
-  * [Profile](http://wiki.kldp.org/wiki.php/김정균)
+  * [Profile](https://joungkyun.github.com/)
   * 게시판 관리 프로그램(OOPS Administration Center)을 기증하면서 참여 시작
   * 0.6 부터 현재까지 JSBoard의 코드 Maintaining을 하고 있음
 
