@@ -1,7 +1,7 @@
 Contributors
 ===
 
-##1. Original Developer
+## 1. Original Developer
 
  * 김병찬 http://linux.sarang.net/
   * 적수, redhand라는 NICK으로 알려져 있음
@@ -9,13 +9,13 @@ Contributors
   * 여러가지 application의 한글 patch
  * 1999년 8월 경 김병찬님의 홈페이지에서 사용하던 게시판을 [GPLv2](https://raw.githubusercontent.com/Joungkyun/JSBoard/master/LICENSE) 라이센스로 공개
 
-##2. Maintainer
+## 2. Maintainer
  * 김정균 http://oops.org
   * [Profile](https://joungkyun.github.com/)
   * 게시판 관리 프로그램(OOPS Administration Center)을 기증하면서 참여 시작
   * 0.6 부터 현재까지 JSBoard의 코드 Maintaining을 하고 있음
 
-##3. Special Thanks
+## 3. Special Thanks
  * 장현성 https://github.com/peter-jang
   * JSBoard 2.0.11 ~ 2.0.13 developer
  * 최기수 choiks@nuri.net
@@ -30,7 +30,7 @@ Contributors
   * hacksware 보안 사이트 운영
   * JSBoard의 보안 버그 및 exploit을 reporting
 
-##4. Version History
+## 4. Version History
  * v0.1 (1999/08)
   * 김병찬
  * v0.2 (1999/11/17)
